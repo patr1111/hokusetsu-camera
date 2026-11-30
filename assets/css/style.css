@@ -786,3 +786,5 @@ body{padding-top:0}
 }
 .nav .btn--sm{white-space:nowrap;flex:none}
 @media (max-width:640px){.nav__name em{display:none}}
+
+.nav__logo{width:34px;height:34px;flex:none;object-fit:contain}
