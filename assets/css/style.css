@@ -784,3 +784,5 @@ body{padding-top:0}
   .appCards span{font-size:.8rem;padding:22px 10px 10px}
   .solveBand{padding:32px 16px}
 }
+.nav .btn--sm{white-space:nowrap;flex:none}
+@media (max-width:640px){.nav__name em{display:none}}
