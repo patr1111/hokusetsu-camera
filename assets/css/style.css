@@ -792,3 +792,11 @@ body{padding-top:0}
 /* 2026-12-11 ヘッダーは modurise ロゴ＋サブ名のみ */
 .nav__logo--modurise{width:auto;height:46px;object-fit:contain}
 .nav__name--solo em{font-size:.78rem;letter-spacing:.2em;font-weight:700}
+
+/* 2026-12-11 会社概要（特機サイトと同一内容をサイト内に掲載） */
+.profileLogo{margin:-8px 0 28px}
+.profileLogo img{width:240px;height:auto}
+.profile{width:100%;border-collapse:collapse;font-size:.92rem}
+.profile th,.profile td{padding:16px 20px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.profile th{width:10.5em;background:var(--tint);color:var(--ink-2);font-weight:500}
+.tableWrap{overflow-x:auto;margin-top:28px}
