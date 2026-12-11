@@ -788,3 +788,7 @@ body{padding-top:0}
 @media (max-width:640px){.nav__name em{display:none}}
 
 .nav__logo{width:34px;height:34px;flex:none;object-fit:contain}
+
+/* 2026-12-11 ヘッダーは modurise ロゴ＋サブ名のみ */
+.nav__logo--modurise{width:auto;height:46px;object-fit:contain}
+.nav__name--solo em{font-size:.78rem;letter-spacing:.2em;font-weight:700}
